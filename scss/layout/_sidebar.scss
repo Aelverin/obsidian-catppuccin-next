@@ -655,13 +655,10 @@ body.ctp-numbered-folder-colors {
 }
 
 body.ctp-tighten-sidebar-padding {
-  @media only screen and (min-width: 768px) {
+  @media only screen and (width >= 768px) {
     .nav-file-title,
     .nav-folder-title {
-      padding-top: 3px;
-      padding-right: 5px;
-      padding-bottom: 2px;
-      padding-left: 24px;
+      padding: 3px 5px 2px 24px;
     }
   }
 }

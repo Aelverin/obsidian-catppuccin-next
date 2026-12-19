@@ -4125,13 +4125,10 @@ body.ctp-numbered-folder-colors .nav-folder:has(> .nav-folder-title:is([data-pat
   color: inherit;
 }
 
-@media only screen and (min-width: 768px) {
+@media only screen and (width >= 768px) {
   body.ctp-tighten-sidebar-padding .nav-file-title,
   body.ctp-tighten-sidebar-padding .nav-folder-title {
-    padding-top: 3px;
-    padding-right: 5px;
-    padding-bottom: 2px;
-    padding-left: 24px;
+    padding: 3px 5px 2px 24px;
   }
 }
 
@@ -4354,7 +4351,7 @@ body:not(.is-phone) .vertical-tab-nav-item.is-active {
 .vertical-tab-nav-item:hover .vertical-tab-nav-item-icon,
 .horizontal-tab-nav-item.is-active .vertical-tab-nav-item-icon,
 .vertical-tab-nav-item.is-active .vertical-tab-nav-item-icon {
-  color: var(--text-on--accent);
+  color: var(--text-on-accent);
 }
 
 /**
@@ -5201,7 +5198,7 @@ li[data-task=b] > p > input:checked {
   border: none;
   border-radius: 0;
   background-image: none;
-  background-color: currentColor;
+  background-color: currentcolor;
   -webkit-mask-size: var(--checkbox-icon);
   -webkit-mask-position: 50% 50%;
 }
@@ -5250,9 +5247,9 @@ li[data-task="/"] > p > input:checked {
   position: relative;
   overflow: hidden;
 }
-input[data-task="/"]:checked:after,
-li[data-task="/"] > input:checked:after,
-li[data-task="/"] > p > input:checked:after {
+input[data-task="/"]:checked::after,
+li[data-task="/"] > input:checked::after,
+li[data-task="/"] > p > input:checked::after {
   top: 0;
   left: 0;
   content: " ";
