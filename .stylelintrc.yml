@@ -1,17 +1,17 @@
 extends:
-  - stylelint-config-standard
   - stylelint-config-standard-scss
-  - stylelint-config-idiomatic-order
-ignore-files:
+
+ignoreFiles:
   - node_modules/**/*
-plugins:
-  - stylelint-order
-  - stylelint-declaration-block-no-ignored-properties
+
 rules:
   alpha-value-notation: percentage
   color-function-notation: legacy
-  property-no-vendor-prefix:
-  - true
-  - ignoreProperties:
-    - "/^mask-/"
+  color-function-alias-notation: null
+  selector-class-pattern: null
+  property-no-vendor-prefix: null
+  declaration-empty-line-before: null
+  rule-empty-line-before: null
+  custom-property-empty-line-before: null
+  comment-empty-line-before: null
   scss/double-slash-comment-whitespace-inside: null

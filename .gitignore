@@ -1,7 +1,6 @@
 .DS_Store
-scss-old-theme/
-theme.css.map
-scss-rebuild/
+Thumbs.db
 node_modules/
 .sass-cache/
 dist/
+*.css.map
