@@ -36,6 +36,23 @@
 <img src="assets/raw-flavor-screenshots/mocha.webp" alt="Preview of Mocha"/>
 </details>
 
+## Changes
+
+- Neutral hover backgrounds
+- Better text and code comment contrast
+- No bold text on hover
+- Consistent active and selected states
+- More compact file explorer
+- Fixed folder indentation and collapse arrows
+- Fixed search result titles and highlighting
+- Scrollable sidebar tabs
+- Reworked settings and command palette colors
+- Reworked toggle and slider colors
+- Separate UI and document colors
+- No bundled fonts or font overrides
+- Simplified SCSS and build tooling
+- Switched from pnpm to npm
+
 ## Usage
 
 Copy [theme.css](theme.css) and [manifest.json](manifest.json) to
