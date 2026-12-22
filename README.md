@@ -77,5 +77,25 @@ npm run build
 npm run lint
 ```
 
+## 💝 Thanks to
+
++ [mbeckrich](https://github.com/mbeckrich)
++ [AnubisNekhet](https://github.com/anubisnekhet)
++ [pitoniak32](https://github.com/pitoniak32)
++ [hiimsergey](https://github.com/hiimsergey)
++ [GabeVilela](https://github.com/GabeVilela)
++ [Aidavdw](https://github.com/Aidavdw)
++ [Andrea18500](https://github.com/Andrea18500)
++ [wwwillgunnn](https://github.com/wwwillgunnn)
++ The talented and kindhearted people in the Obsidian discord's
+  CSS channel. In particular:
+    + [Chetachi](https://github.com/chetachiezikueuzor/Yin-and-Yang-Theme/)
+    + [Kepano](https://github.com/kepano/obsidian-minimal)
+    + [mgmeyers](https://github.com/mgmeyers/obsidian-california-coast-theme)
+    + [jdanielmourao](https://github.com/jdanielmourao/obsidian-sanctum)
+
+&nbsp;
+
 <p align="center"><img src="assets/gray0_ctp_on_line.svg" alt="Cat sitting on gray line"/></p>
+<p align="center">Copyright &copy; 2021-present <a href="https://github.com/catppuccin" target="_blank">Catppuccin Org</a></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8" alt="MIT license"/></a></p>
