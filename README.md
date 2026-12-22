@@ -79,6 +79,8 @@ npm run lint
 
 ## 💝 Thanks to
 
+Acknowledgements from the original Catppuccin for Obsidian project.
+
 + [mbeckrich](https://github.com/mbeckrich)
 + [AnubisNekhet](https://github.com/anubisnekhet)
 + [pitoniak32](https://github.com/pitoniak32)
